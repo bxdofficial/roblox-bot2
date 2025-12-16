@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "roblox-bot-481421",
+  "private_key_id": "13454f2a4f9eab3ef169e50b0f36c1f86737d14e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCduZzT/+DmJxtL\n83IZWPkVWjcAWeqcPRoZlrkpxlqG48oRg2rjr6rWjggWZdrfvxGgW56XY//+y+Q+\nzxpdLI/5zaWSRGFtJlcjFgCJIQQVQFXZGel8uXa8aA4aEdXmZvpj/hjsssMJ+JZw\nfzEnHtfuXXbN7wG1VYvCssEzPIoSrjM5iZEJ2Lq6ICJGZu2v0LNz0YMV2LEoiVWv\nsYaIGOFQkAi8/zhcxxVWbJp0SkM2EZ7Mj/WB4uU68qqhG5gCNvUPO0BFgGV3EEmq\nfsuYBe2v4CZrbzuGWuYuJD5sMRAGIoLA0w3e16NRhl/bzlfYgBBYwif7KVdRuJ9y\nkcSYioFrAgMBAAECggEACvtIaw5Ox1eDtAcQM6mZNh5g4/petmAeuBdhbwIrfWbQ\nw+VlhNLPTz72WzDeS2PPQ139rca9pSznCGR9Dm2y3I6v734pVmMr//phMSsGUMB4\n+bOvKQr0tGt+R9xkCzWyS1H+xEQyBjizqMOCVZn1KNiDFBWHBewd3gF6KCoX5vLz\n52tId2AbhGQMlikurwg5k+IwQndMJsBBhZGXqpr8uUA32BadqJhYXepUHqhcuCYk\ny99wCy7KfOoZ98xXBTSpBRWghzRuPynAkGcpNmLOdr/Hj7tFPPdTzEI3NRSNX+yY\nrLphWPBFcTYxgOc4E3zHYIN2nBM8XAArOmD2bNXP8QKBgQDejb+4G0D4jA836uBu\nAuQmf08Wbf7KgF1iokN0zkdcFvlDBzrI4UDJtPtMWvEUpOFK3srJ83CXJ64SCm13\nVlU9mEgCC07VrsKyUdFzQARDdT2GtIQc+IX8/xKlGvFdt3+V4i7WC/kkibm7QadV\nU9XXHtxZ7GEDOiah+nwaii4BswKBgQC1bbpBzvlwzU/dYsaT3FYov4+ZyD9p4VF3\non2KZKw/z8f4PfXu01OGIcSsPcnfYGLvq8eH+uda8IHBYaUpR94ATR3nRsNZYogQ\n+E6NRlU2Hq6c0xd/tkAjRi6/HU99/fYX06Rh08nFjlBVb04PGhOX6ZEGlG36Qde2\nv35dQwd1aQKBgQC8GXRECAzmxYILUeI0OQ9aFlni7D7gKpRDTD/VVo9rnyM36sFd\njTyz/toy095VA3JDVIBzJeUwbGIsb1HL/lT3RWD/EU2lPxrhmlN7pEy2Mz44PxQ2\nZDri9TduApKkEfas2MmbMe12W012nmvuq3feZP/6pNXt41VJrCr+R3HRDwKBgCju\nwrEKQ1jh2Xz3RhoiAgZbgciOV1BKF5lIPc61e+9Br7ogMJZbc2K1x6ucnSkak/fC\n59eUEhKAZKX+o8a2gi3LOE3vty85fb1maEKTdbIqJfcX4RtdQQc0VGOl90NTwuwJ\nQfMYV1ONEi7UV+YsWfNSLPgxEMb/h+2hMp9T+iDRAoGAYFVNWb4eHt8Ud/ZnEv99\nZu9khX+/StVvWHBfVoorvlhUE8TAvcvU8X0B9pHMdAh3IfFFqqH1gvuh9WPzvLut\ncyF1j7+SDFmbtbRHuCiO+X3uKbaZddWZMz883UNDsF4Ha8tV3AeFCG7tyb4W7yb2\n/8O+rPlcLbiSOAKyCX/RRko=\n-----END PRIVATE KEY-----\n",
+  "client_email": "roblox@roblox-bot-481421.iam.gserviceaccount.com",
+  "client_id": "109389489433461622631",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/roblox%40roblox-bot-481421.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
